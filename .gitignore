@@ -1,0 +1,12 @@
+# Pythonの仮想環境
+venv/
+.venv/
+__pycache__/
+
+# 入出力データ（これらはGitHubに上げないのが一般的）
+*.pdf
+*.csv
+*.png
+
+# Mac特有のゴミファイル
+.DS_Store
